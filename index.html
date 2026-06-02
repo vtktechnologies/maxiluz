@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maxiluz Materiais Elétricos | Especialistas em Iluminação</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Adicionadas as fontes Inter (moderna e legível) e Cinzel (elegante/premium para títulos) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#" class="brand-logo">
+                <img src="images/logo.png" alt="Maxiluz Materiais Elétricos" class="logo-img">
+            </a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home">Início</a>
+                <a href="#servicos">Produtos</a>
+                <a href="#instagram">Galeria</a>
+                <a href="#contato">Contato</a>
+            </nav>
+            <div class="header-cta">
+                <a href="https://wa.me/5545999723970" target="_blank" class="btn-whatsapp small">
+                    <i class="fab fa-whatsapp"></i> Fale Conosco
+                </a>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-tagline">Atendemos do início ao fim da sua obra</span>
+            <h1 class="hero-title">Especialistas em Iluminação!</h1>
+            <p class="hero-description">Do básico da instalação elétrica aos projetos luminotécnicos mais sofisticados. Encontre as melhores soluções e designs para clarear suas ideias.</p>
+            <a href="https://wa.me/5545999723970?text=Olá!%20Gostaria%20de%20fazer%20um%20orçamento%20de%20materiais%20elétricos." target="_blank" class="btn-whatsapp large">
+                <i class="fab fa-whatsapp"></i> Solicitar Orçamento
+            </a>
+        </div>
+    </section>
+
+    <section id="servicos" class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Soluções em Luz & Energia</h2>
+                <p>Variedade premium e suporte técnico para engenheiros, arquitetos e construtores.</p>
+            </div>
+            
+            <div class="carousel-container">
+                <div class="carousel-track" id="carouselTrack">
+                    <div class="carousel-slide">
+                        <div class="slide-card">
+                            <img src="images/image1.jpg" alt="Lustres e Iluminação LED">
+                            <div class="slide-caption">
+                                <h3>Iluminação Decorativa & LED</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="slide-card">
+                            <img src="images/image2.jpg" alt="Fios e condutores elétricos">
+                            <div class="slide-caption">
+                                <h3>Condutores & Cabos Elétricos</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="slide-card">
+                            <img src="images/image3.jpg" alt="Interruptores sofisticados">
+                            <div class="slide-caption">
+                                <h3>Interruptores & Tomadas</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="slide-card">
+                            <img src="images/image4.jpg" alt="Painéis de distribuição e disjuntores">
+                            <div class="slide-caption">
+                                <h3>Painéis & Proteção Elétrica</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="slide-card">
+                            <img src="images/image5.jpg" alt="Eletrodutos e conexões">
+                            <div class="slide-caption">
+                                <h3>Infraestrutura & Infra Completa</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="carousel-btn prev" id="prevBtn" aria-label="Slide anterior"><i class="fas fa-chevron-left"></i></button>
+                <button class="carousel-btn next" id="nextBtn" aria-label="Próximo slide"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <section id="instagram" class="instagram-section">
+        <div class="instagram-content">
+            <i class="fab fa-instagram insta-icon"></i>
+            <h2>Inspire-se no nosso feed</h2>
+            <p>Siga-nos no Instagram para acompanhar novidades em tendências de iluminação, produtos novos e dicas para a sua obra.</p>
+            <a href="https://www.instagram.com/maxiluzmateriaiseletricos/" target="_blank" class="btn-instagram">
+                @maxiluzmateriaiseletricos
+            </a>
+        </div>
+    </section>
+
+    <section id="contato" class="contact-section">
+        <div class="container grid-contact">
+            <div class="contact-block map-block">
+                <h3>Nossa Loja</h3>
+                <div class="map-wrapper">
+                    <!-- Mapa exato baseado no endereço real da Maxiluz em Toledo - PR -->
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3615.176461935579!2d-53.74312682462295!3d-24.720816914526543!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94f3957eb620c329%3A0xe549b0ff1da77d34!2sR.%20Bar%C3%A3o%20do%20Rio%20Branco%2C%201845%20-%20Centro%2C%20Toledo%20-%20PR%2C%2085900-005!5e0!3m2!1spt-BR!2sbr!4v1717345000000!5m2!1spt-BR!2sbr" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+                <div class="address-details">
+                    <p><i class="fas fa-map-marker-alt"></i>R. Barão do Rio Branco, 1845, Toledo, Paraná - CEP 85900-005</p>
+                    <p><i class="fas fa-phone-alt"></i>Telefone Fixo: (45) 3277-3259</p>
+                    <p><i class="fab fa-whatsapp"></i>WhatsApp: (45) 99972-3970</p>
+                </div>
+            </div>
+
+            <div class="contact-block info-block">
+                <h3>Atendimento</h3>
+                <div class="schedule-box">
+                    <p class="schedule-title"><i class="far fa-clock"></i> Horário Comercial</p>
+                    <p class="schedule-days">SEGUNDA A SÁBADO</p>
+                    <p class="schedule-hours">Segunda a Sexta das 08h às 18h | Sábados das 08h às 12h</p>
+                </div>
+                <div class="services-alert">
+                    <p class="alert-title"><i class="fas fa-lightbulb"></i> Tudo Para Sua Instalação</p>
+                    <ul>
+                        <li><i class="fas fa-bolt"></i> Linha Completa de Alta e Baixa Tensão</li>
+                        <li><i class="fas fa-bolt"></i> Lustres, Pendentes, Spots e Fitas LED</li>
+                        <li><i class="fas fa-bolt"></i> Consultoria técnica para listas de materiais</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 Maxiluz Materiais Elétricos. Todos os direitos reservados. Eficiência e Brilho para sua Obra.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

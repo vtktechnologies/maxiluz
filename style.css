@@ -1,0 +1,523 @@
+/* ==========================================================================
+   PALETA DE CORES & VARIÁVEIS (Maxiluz Premium Electrical & Lighting)
+   ========================================================================== */
+:root {
+    --bg-dark-primary: #0A0F12;       /* Fundo escuro azulado absoluto */
+    --bg-dark-secondary: #0F171C;     /* Fundo escuro secundário para blocos */
+    --brand-teal: #093C46;            /* Azul Petróleo do logotipo */
+    --brand-gold: #D4A373;            /* Dourado extraído do logo */
+    --brand-gold-hover: #B88A5B;      /* Tom de dourado para interações */
+    --accent-yellow: #FFD166;         /* Amarelo lâmpada para destaques */
+    --text-light: #F5F7F8;            /* Texto principal claro */
+    --text-muted: #8A9A9F;            /* Texto secundário/suave azulado */
+    --whatsapp-green: #25D366;        /* Verde oficial WhatsApp */
+    --whatsapp-hover: #20BA56;
+    --transition-smooth: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* ==========================================================================
+   RESET & ESTILOS GERAIS
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+body {
+    background-color: var(--bg-dark-primary);
+    color: var(--text-light);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+    padding-top: 75px; 
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: var(--transition-smooth);
+}
+
+/* ==========================================================================
+   HEADER (STICKY & PREMIUM)
+   ========================================================================== */
+.main-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: rgba(10, 15, 18, 0.90);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(212, 163, 115, 0.1);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.6);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px 20px;
+}
+
+/* Atualização no container do link da logo */
+.brand-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%; /* Garante que respeite a altura do container */
+}
+
+/* Nova classe específica para a imagem da logo */
+.logo-img {
+    height: 45px;            /* Define uma altura elegante para o cabeçalho fixo */
+    width: auto;             /* Mantém a proporção original da largura automaticamente */
+    object-fit: contain;     /* Garante que a imagem não seja distorcida */
+    transition: var(--transition-smooth);
+}
+
+/* Efeito opcional: leve zoom ou mudança de opacidade ao passar o mouse */
+.brand-logo:hover .logo-img {
+    transform: scale(1.02);
+}
+
+.logo-subtitle {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: var(--text-light);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-top: 2px;
+}
+
+.nav-menu a {
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0 15px;
+    color: var(--text-muted);
+}
+
+.nav-menu a:hover, .nav-menu a.active {
+    color: var(--brand-gold);
+}
+
+/* Botões Customizados */
+.btn-whatsapp {
+    background-color: var(--whatsapp-green);
+    color: #FFF;
+    font-weight: 600;
+    border-radius: 50px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+}
+
+.btn-whatsapp:hover {
+    background-color: var(--whatsapp-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(37, 211, 102, 0.5);
+}
+
+.btn-whatsapp.small {
+    padding: 8px 18px;
+    font-size: 0.85rem;
+}
+
+.btn-whatsapp.large {
+    padding: 15px 35px;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--text-light);
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* ==========================================================================
+   SEÇÃO HERO
+   ========================================================================== */
+.hero-section {
+    position: relative;
+    height: calc(100vh - 75px);
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-image: linear-gradient(rgba(10, 15, 18, 0.8), rgba(10, 15, 18, 0.9)), 
+                      url('images/hero-lighting.jpg'); /* Adicione uma imagem conceitual de iluminação aqui */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+    padding: 0 20px;
+}
+
+.hero-tagline {
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 4px;
+    color: var(--brand-gold);
+    display: block;
+    margin-bottom: 15px;
+}
+
+.hero-title {
+    font-family: 'Cinzel', serif;
+    font-size: 3.8rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    text-shadow: 2px 4px 10px rgba(0, 0, 0, 0.9);
+}
+
+.hero-description {
+    font-size: 1.15rem;
+    color: #E2E8F0;
+    margin-bottom: 35px;
+    font-weight: 300;
+}
+
+/* ==========================================================================
+   SEÇÃO DE PRODUTOS / GALERIA (CARROSSEL)
+   ========================================================================== */
+.services-section {
+    position: relative;
+    padding: 100px 0;
+    background-color: var(--bg-dark-secondary);
+    z-index: 5;
+    transform: translateZ(0);
+    -webkit-transform: translateZ(0);
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-header h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 2.5rem;
+    color: var(--brand-gold);
+    margin-bottom: 15px;
+}
+
+.section-header p {
+    color: var(--text-muted);
+    font-weight: 400;
+}
+
+.carousel-container {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    padding: 20px 0;
+}
+
+.carousel-track {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    width: 100%;
+}
+
+.carousel-slide {
+    flex: 0 0 33.333%;
+    padding: 0 15px;
+}
+
+.slide-card {
+    background: var(--bg-dark-primary);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+    border: 1px solid rgba(212, 163, 115, 0.05);
+    transition: var(--transition-smooth);
+}
+
+.slide-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(212, 163, 115, 0.3);
+}
+
+.slide-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+}
+
+.slide-caption {
+    padding: 20px;
+    border-left: 4px solid var(--brand-gold); 
+}
+
+.slide-caption h3 {
+    font-size: 1.15rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(15, 23, 28, 0.9);
+    border: 1px solid rgba(212, 163, 115, 0.3);
+    color: var(--brand-gold);
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    z-index: 10;
+    transition: var(--transition-smooth);
+}
+
+.carousel-btn:hover {
+    background: var(--brand-gold);
+    color: var(--bg-dark-primary);
+}
+
+.carousel-btn.prev { left: 5px; }
+.carousel-btn.next { right: 5px; }
+
+/* ==========================================================================
+   SEÇÃO INTERMÉDIA INSTAGRAM
+   ========================================================================== */
+.instagram-section {
+    padding: 80px 20px;
+    background: linear-gradient(rgba(10, 15, 18, 0.9), rgba(10, 15, 18, 0.9)), url('https://images.unsplash.com/photo-1565538810844-1e119412966b?q=80&w=1920&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    border-top: 1px solid rgba(212, 163, 115, 0.1);
+    border-bottom: 1px solid rgba(212, 163, 115, 0.1);
+}
+
+.insta-icon {
+    font-size: 3rem;
+    color: var(--brand-gold);
+    margin-bottom: 20px;
+}
+
+.instagram-content h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.instagram-content p {
+    color: var(--text-muted);
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+
+.btn-instagram {
+    display: inline-block;
+    padding: 12px 30px;
+    border: 2px solid var(--brand-gold);
+    color: var(--brand-gold);
+    font-weight: 600;
+    border-radius: 50px;
+    letter-spacing: 0.5px;
+}
+
+.btn-instagram:hover {
+    background-color: var(--brand-gold);
+    color: var(--bg-dark-primary);
+}
+
+/* ==========================================================================
+   SEÇÃO DE CONTACTOS (GRID)
+   ========================================================================== */
+.contact-section {
+    padding: 100px 0;
+    background-color: var(--bg-dark-primary);
+}
+
+.grid-contact {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.contact-block h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.8rem;
+    color: var(--brand-gold);
+    margin-bottom: 25px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.contact-block h3::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 50px;
+    height: 2px;
+    background-color: var(--brand-gold);
+}
+
+.map-wrapper {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    margin-bottom: 20px;
+}
+
+.address-details {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.address-details p {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #E2E8F0;
+}
+
+.address-details i {
+    color: var(--brand-gold);
+    width: 20px;
+    text-align: center;
+}
+
+/* Caixa de Alerta & Horários */
+.schedule-box {
+    background-color: var(--bg-dark-secondary);
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    border: 1px solid rgba(212, 163, 115, 0.05);
+}
+
+.schedule-title {
+    color: var(--brand-gold);
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.schedule-days {
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.schedule-hours {
+    color: var(--text-muted);
+}
+
+.services-alert {
+    background: linear-gradient(145deg, #0f1c24, #0f171c);
+    padding: 25px;
+    border-radius: 8px;
+    border-left: 4px solid var(--brand-gold);
+}
+
+.alert-title {
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: var(--text-light);
+}
+
+.services-alert ul {
+    list-style: none;
+}
+
+.services-alert li {
+    margin-bottom: 10px;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+.services-alert li i {
+    color: var(--accent-yellow);
+    margin-right: 8px;
+}
+
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
+.main-footer {
+    background-color: #05080A;
+    padding: 30px 20px;
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    border-top: 1px solid rgba(255,255,255,0.02);
+}
+
+/* ==========================================================================
+   MEDIA QUERIES
+   ========================================================================== */
+@media (max-width: 992px) {
+    .carousel-slide { flex: 0 0 50%; }
+    .grid-contact { grid-template-columns: 1fr; gap: 40px; }
+    .hero-title { font-size: 2.8rem; }
+    .logo-img { height: 38px; }
+}
+
+@media (max-width: 768px) {
+    .menu-toggle { display: block; }
+    .nav-menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--bg-dark-primary);
+        display: none;
+        flex-direction: column;
+        text-align: center;
+        padding: 20px 0;
+        border-bottom: 1px solid rgba(212, 163, 115, 0.1);
+        box-shadow: 0 10px 10px rgba(0,0,0,0.6);
+    }
+    .nav-menu.active { display: flex; }
+    .nav-menu a { margin: 15px 0; display: block; }
+    .header-cta { display: none; }
+    .hero-section { height: auto; padding: 100px 0; background-attachment: scroll; }
+    .hero-title { font-size: 2.2rem; }
+    .carousel-slide { flex: 0 0 100%; }
+    .services-section { padding: 60px 0; }
+}
